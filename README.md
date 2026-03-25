@@ -37,7 +37,7 @@ bank-api/
 
 ```bash
 # 1. Clone and enter the project
-git clone <your-repo-url>
+git clone https://github.com/Abhijeetsingh0022/bank-api.git
 cd bank-api
 
 # 2. Create venv + install all dependencies (one command)
