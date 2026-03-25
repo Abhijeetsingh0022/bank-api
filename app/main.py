@@ -43,13 +43,13 @@ app.include_router(banks.router)
 app.include_router(branches.router)
 
 
-@app.get("/", tags=["Health"])
+@app.api_route("/", methods=["GET", "HEAD"], tags=["Health"])
 def root():
     """Basic root endpoint so base URL does not return 404."""
     return {"message": "Bank Branch API is running", "docs": "/docs", "health": "/health"}
 
 
-@app.get("/health", tags=["Health"])
+@app.api_route("/health", methods=["GET", "HEAD"], tags=["Health"])
 def health_check():
     """Simple liveness probe — useful for deployment platforms."""
     return {"status": "ok", "version": settings.APP_VERSION}
